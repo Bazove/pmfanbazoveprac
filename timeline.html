@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<!-- © 2026 bazove. Все права защищены. Копирование без разрешения автора запрещено. -->
+<html lang="ru" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Хронология | Пошлая Молли</title>
+    <meta name="author" content="bazove">
+    <meta name="copyright" content="© 2026 bazove">
+    <meta name="description" content="Хронология группы «Пошлая Молли» с 2016 по 2024 год.">
+    <!-- Ставим тему и язык до загрузки CSS, чтобы страница не мигала -->
+    <script>
+        (function () {
+            try {
+                var th = localStorage.getItem('pm-theme');
+                if (th === 'light' || th === 'dark') document.documentElement.setAttribute('data-theme', th);
+            } catch (e) {}
+        })();
+    </script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap&subset=cyrillic,cyrillic-ext,latin" rel="stylesheet">
+</head>
+<body data-page="timeline">
+
+    <!-- Шапка / Навигация -->
+    <header class="header">
+        <a href="index.html" class="logo" style="text-decoration:none">ПОШЛАЯ МОЛЛИ</a>
+        <nav class="nav">
+            <a href="index.html#hero" class="nav-link" data-i18n="nav.home">Главная</a>
+            <a href="index.html#albums" class="nav-link" data-i18n="nav.albums">Альбомы</a>
+            <a href="members.html" class="nav-link" data-i18n="nav.members">Участники</a>
+            <a href="index.html#about" class="nav-link" data-i18n="nav.about">О группе</a>
+            <a href="timeline.html" class="nav-link active" aria-current="page" data-i18n="nav.timeline">Хронология</a>
+        </nav>
+        <div class="header-controls">
+            <!-- Переключатель языка -->
+            <div class="lang-switch" role="group" aria-label="Язык" id="langSwitch">
+                <button type="button" class="lang-btn" data-lang="ru">RU</button>
+                <button type="button" class="lang-btn" data-lang="en">EN</button>
+                <button type="button" class="lang-btn" data-lang="kk">ҚАЗ</button>
+            </div>
+            <!-- Переключатель темы -->
+            <button type="button" class="theme-toggle" id="themeToggle" aria-label="Сменить тему">
+                <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="4"></circle>
+                    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+                </svg>
+                <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <main class="page-main timeline-page">
+        <h1 class="section-title" data-i18n="timeline.title">ХРОНОЛОГИЯ</h1>
+        <p class="page-subtitle" data-i18n="timeline.subtitle">Путь группы с 2016 по 2024 год.</p>
+        <ol class="timeline" id="timelineList"></ol>
+        <div class="page-actions">
+            <a href="index.html#albums" class="btn ghost-btn" data-i18n="timeline.albums">К альбомам</a>
+            <a href="members.html" class="btn primary-btn" data-i18n="timeline.members">Смотреть участников</a>
+        </div>
+    </main>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <p data-i18n="footer.text">&copy; 2026 bazove. Фан-сайт «Пошлая Молли». Все права защищены.</p>
+        <p class="footer-rights" data-i18n="footer.rights"></p>
+        <p class="footer-brand">made by <span>bazove</span></p>
+    </footer>
+
+    <!-- Кнопка «наверх» -->
+    <button type="button" class="to-top" id="toTopBtn" aria-label="Наверх">&uarr;</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
